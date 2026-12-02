@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bianca ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<header>
+    <div class="logo">NETFLIX</div>
+</header>
+
+<section class="hero">
+    <div class="overlay">
+        <h1>BIANCA ❤️</h1>
+
+        <p>
+            Uma história que começou no Instagram,
+            passou por risadas, cervejas, saudades,
+            reencontros e continua sendo minha favorita.
+        </p>
+
+        <button onclick="iniciarHistoria()">
+            ▶ Assistir
+        </button>
+    </div>
+</section>
+
+<h2 class="titulo">Continuar Assistindo</h2>
+
+<div class="catalogo">
+
+    <div class="card" onclick="abrirEpisodio(0)">
+        <h3>EP.1 - O Match</h3>
+    </div>
+
+    <div class="card" onclick="abrirEpisodio(1)">
+        <h3>EP.2 - Sexta-Feira</h3>
+    </div>
+
+    <div class="card" onclick="abrirEpisodio(2)">
+        <h3>EP.3 - O Primeiro Beijo</h3>
+    </div>
+
+    <div class="card" onclick="abrirEpisodio(3)">
+        <h3>EP.4 - Três Dias</h3>
+    </div>
+
+    <div class="card" onclick="abrirEpisodio(4)">
+        <h3>EP.5 - Os Finais de Semana</h3>
+    </div>
+
+    <div class="card" onclick="abrirEpisodio(5)">
+        <h3>EP.6 - Nosso Namoro</h3>
+    </div>
+
+    <div class="card" onclick="abrirEpisodio(6)">
+        <h3>EP.7 - As Tempestades</h3>
+    </div>
+
+    <div class="card" onclick="abrirEpisodio(7)">
+        <h3>EP.8 - A Saudade</h3>
+    </div>
+
+    <div class="card" onclick="abrirEpisodio(8)">
+        <h3>EP.9 - O Reencontro</h3>
+    </div>
+
+    <div class="card" onclick="abrirEpisodio(9)">
+        <h3>EP.10 - Cecilia</h3>
+    </div>
+
+    <div class="card final" onclick="abrirEpisodio(10)">
+        <h3>FINAL DA TEMPORADA ❤️</h3>
+    </div>
+
+</div>
+
+<div id="modal" class="modal">
+
+    <span class="fechar" onclick="fecharModal()">×</span>
+
+    <div class="conteudo">
+
+        <img id="fotoEpisodio" src="" alt="">
+
+        <h2 id="titulo"></h2>
+
+        <p id="texto"></p>
+
+        <div class="navegacao">
+
+            <button id="anteriorBtn"
+                    onclick="episodioAnterior()">
+                ⬅
+            </button>
+
+            <button id="proximoBtn"
+                    onclick="proximoEpisodio()">
+                ➡
+            </button>
+
+            <button id="reiniciarBtn"
+                    onclick="reiniciarHistoria()"
+                    style="display:none;">
+                ❤️ Ver Novamente
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

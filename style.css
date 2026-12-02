@@ -1,0 +1,198 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#141414;
+    color:white;
+}
+
+.logo{
+    color:#E50914;
+    font-size:40px;
+    font-weight:bold;
+    padding:20px;
+}
+
+.hero{
+    height:90vh;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.6),
+    rgba(0,0,0,.8)
+    ),
+    url("./imagens/imagem (1).jpeg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+
+    padding:50px;
+}
+
+.overlay{
+    max-width:600px;
+}
+
+.overlay h1{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.overlay p{
+    font-size:20px;
+    line-height:1.6;
+    margin-bottom:20px;
+}
+
+button{
+    background:#E50914;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    font-size:18px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.titulo{
+    padding:25px;
+}
+
+.catalogo{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    padding:20px;
+}
+
+.card{
+    background:#222;
+    width:250px;
+    height:120px;
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    transition:.3s;
+    text-align:center;
+    padding:10px;
+}
+
+.card:hover{
+    background:#333;
+    transform:scale(1.05);
+}
+
+.final{
+    background:#E50914;
+}
+
+.modal{
+    display:none;
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:9999;
+
+    background:#000;
+
+    overflow-y:auto;
+
+    padding:20px;
+}
+
+.conteudo{
+    max-width:900px;
+    width:100%;
+
+    margin:0 auto;
+
+    text-align:center;
+
+    background:#000;
+}
+
+#fotoEpisodio{
+    width:100%;
+    max-width:700px;
+    max-height:450px;
+    object-fit:contain;
+    border-radius:12px;
+    margin-bottom:25px;
+}
+
+.conteudo h2{
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+.conteudo p{
+    font-size:18px;
+    line-height:1.4;
+    max-width:90%;
+    margin:0 auto;
+    white-space:pre-line;
+}
+
+
+.fechar{
+    position:absolute;
+    top:20px;
+    right:30px;
+    font-size:45px;
+    cursor:pointer;
+}
+.navegacao{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+    margin-top:20px;
+    margin-bottom:20px;
+}
+
+.navegacao button{
+
+    width:45px;
+    height:45px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:0;
+
+    font-size:18px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#E50914;
+    color:white;
+
+    cursor:pointer;
+}
+
+#reiniciarBtn{
+
+    width:auto !important;
+
+    min-width:170px;
+
+    height:42px !important;
+
+    font-size:14px !important;
+
+    padding:0 15px !important;
+}
